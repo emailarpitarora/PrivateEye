@@ -1,0 +1,39 @@
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: #0d0d0d;
+    color: #e0d9c4;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #1a1a1a;
+    padding: 1rem;
+    text-align: center;
+}
+nav a {
+    margin: 0 1rem;
+    color: #e0d9c4;
+    text-decoration: none;
+}
+.hero {
+    padding: 2rem;
+    text-align: center;
+    background-color: #2b2b2b;
+}
+.btn {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    margin: 1rem;
+    background-color: #5e503f;
+    color: white;
+    text-decoration: none;
+}
+footer {
+    background-color: #1a1a1a;
+    text-align: center;
+    padding: 1rem;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
